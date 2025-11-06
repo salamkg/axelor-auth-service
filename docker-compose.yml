@@ -1,0 +1,11 @@
+#version: "3.7"
+#services:
+#  keycloak:
+#    image: quay.io/keycloak/keycloak:latest
+#    environment:
+#      KC_DB: postgres
+#      KC_BROWSER_TRUSTED_ORIGINS: "http://localhost:8080,https://localhost:8443"
+#    command: >
+#      start-dev
+#    ports:
+#      - "8080:8080"
